@@ -1,0 +1,6 @@
+ols.json
+
+bin/
+*.exe
+*.pdb
+*.rdbg
